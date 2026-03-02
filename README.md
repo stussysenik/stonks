@@ -1,3 +1,3 @@
-# This repo serves:
+# Stonks
 
-- as the main knowledge hub of mathematically-elaborate proofs.
+everything mathematical i know stocks behavior + fey.app-like usages for long-term 2+ years holding.
